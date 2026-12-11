@@ -64,6 +64,8 @@ Data Aerospike 5.0.0: Important Updates]
 [width="100%",cols="<24%,<14%,<18%,<26%,<18%",options="header",]
 |===
 |Spring Data Aerospike |Spring Boot |Aerospike Client |Aerospike Reactor Client |Aerospike Server
+|6.4.x  |4.2.x |10.6.x |10.6.x |6.1.x.x +
+
 |6.3.x  |4.1.x |10.4.x |10.5.x |6.1.x.x +
 
 |6.2.x  |4.1.x |10.4.x |10.4.x |6.1.x.x +
