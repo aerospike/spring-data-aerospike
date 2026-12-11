@@ -285,6 +285,7 @@ public class ReactiveAerospikeTemplateTransactionUnitTests extends BaseReactiveI
 
     @Test
     // just for testing purposes as performing only one operation in a transaction lacks sense
+    // requires durable delete (writePolicy.durableDelete = true) when using a strong consistency namespace
     public void deleteInTransaction_verifyCommit() {
         DocumentWithPrimitiveIntId document = new DocumentWithPrimitiveIntId(614);
         reactiveTemplate.insert(document).block();
@@ -295,6 +296,7 @@ public class ReactiveAerospikeTemplateTransactionUnitTests extends BaseReactiveI
 
     @Test
     // just for testing purposes as performing only one operation in a transaction lacks sense
+    // requires durable delete (writePolicy.durableDelete = true) when using a strong consistency namespace
     public void deleteAllInTransaction_verifyCommit() {
         List<DocumentWithPrimitiveIntId> documents = List.of(new DocumentWithPrimitiveIntId(615));
         reactiveTemplate.insertAll(documents).blockLast();

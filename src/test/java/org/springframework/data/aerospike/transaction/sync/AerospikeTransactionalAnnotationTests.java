@@ -241,7 +241,8 @@ public class AerospikeTransactionalAnnotationTests extends BaseBlockingIntegrati
     @Test
     @Transactional()
     @Rollback(value = false)
-    // only for testing purposes as performing one write in a transaction lacks sense
+    // Only for testing purposes as performing one write in a transaction lacks sense
+    // Requires durable delete (writePolicy.durableDelete = true) when using a strong consistency namespace
     public void verifyTransaction_oneDelete() {
         TestTransactionSynchronization testSync = new TestTransactionSynchronization(() -> {
             var resultsList = template.findAll(SampleClasses.DocumentWithPrimitiveIntId.class).toList();

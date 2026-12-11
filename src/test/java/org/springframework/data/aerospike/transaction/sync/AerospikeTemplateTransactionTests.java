@@ -434,7 +434,8 @@ public class AerospikeTemplateTransactionTests extends BaseBlockingIntegrationTe
     }
 
     @Test
-    // just for testing purposes as performing only one write in a transaction lacks sense
+    // Just for testing purposes as performing only one write in a transaction lacks sense
+    // Requires durable delete (writePolicy.durableDelete = true) when using a strong consistency namespace
     public void deleteInTransaction() {
         DocumentWithPrimitiveIntId doc = new DocumentWithPrimitiveIntId(1000);
         template.insert(doc);

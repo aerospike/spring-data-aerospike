@@ -258,6 +258,7 @@ public class AerospikeTemplateIndexTests extends BaseBlockingIntegrationTests {
                 )
             );
             String indexName = "idx_selected_names_above_18";
+            additionalAerospikeTestOperations.dropIndex(SET_NAME, indexName);
             template.createIndex(SET_NAME, indexName, IndexType.NUMERIC, IndexCollectionType.DEFAULT, filterExp);
             assertThat(template.indexExists(indexName)).isTrue();
 
