@@ -40,7 +40,7 @@
         <jodatime.version>2.15.1</jodatime.version>
         <lombok.version>1.18.48</lombok.version>
         <awaitility.version>4.4.0</awaitility.version>
-        <logback-test.version>1.6.8</logback-test.version>
+        <logback-test.version>1.6.10</logback-test.version>
         <hibernate-validator.version>9.2.0.Final</hibernate-validator.version>
         <netty.version>4.2.22.Final</netty.version>
         <kryo.version>5.7.1</kryo.version>
