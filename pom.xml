@@ -27,7 +27,7 @@
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <springdata-commons.version>4.2.0</springdata-commons.version>
+        <springdata-commons.version>4.2.1</springdata-commons.version>
         <spring-boot-starter-test.version>4.2.0</spring-boot-starter-test.version>
         <cloud-starter-bootstrap.version>5.1.0</cloud-starter-bootstrap.version>
         <spring-tx.version>7.1.0</spring-tx.version>
